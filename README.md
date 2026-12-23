@@ -216,7 +216,7 @@ Expected: Rule 100101, level 10, on the fifth event.
 
 If AMP alerts do not appear:
 
-- Verify that ADS01 (May be different for you) debug logging is enabled.
+- Verify that ADS01 (may be different for you) debug logging is enabled.
 - Confirm that the configured AMP log path is correct.
 - Verify that the Wazuh log collector can read the files.
 - Confirm that the Wazuh agent is active and connected.
@@ -234,6 +234,7 @@ Only test authentication attempts against systems you own or are authorized to a
 - Debug logging increases local log volume and may contain sensitive information. Protect AMP logs and review disk usage.
 - The supplied filter intentionally excludes token rejection events. Other collection configurations may expose sensitive log content.
 - Future AMP or Wazuh updates may require changes to the decoder or rules.
+- Administrators should review their existing Wazuh active-response policies before installing this integration.
 
 ## References
 
