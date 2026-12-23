@@ -52,7 +52,7 @@ Debug logging is necessary for the authentication events used by this integratio
 2. Open the Wazuh dashboard.
 3. Navigate to the `Server management` tab >> `Decoders`.
 4. Select `Add new decoders file`.
-5. Name the file `amp_decoder.xml`.
+5. Name the file `amp-decoder.xml`.
 6. Paste the contents of the downloaded file and save.
 
 ### 3. Install the Rules
@@ -60,7 +60,7 @@ Debug logging is necessary for the authentication events used by this integratio
 1. Download [amp-rules.xml](amp-rules.xml).
 2. Navigate to the `Server management` tab >> `Rules`.
 3. Select `Add new rules file`.
-4. Name the file `amp_rules.xml`.
+4. Name the file `amp-rules.xml`.
 5. Paste the contents of the downloaded file and save.
 
 Ensure custom rule IDs 100100–100103 are not already in use. If they are, assign unused IDs and update the corresponding rule references.
@@ -83,7 +83,7 @@ Edit the configuration:
 sudo nano /var/ossec/etc/ossec.conf
 ```
 
-Add the contents of `amp_logcollector.xml` inside an existing `ossec_config` section. Do NOT replace the entire configuration file.
+Add the contents of `amp-logcollector.xml` inside an existing `ossec_config` section. Do NOT replace the entire configuration file.
 
 The default AMP log path used by this integration is:
 
