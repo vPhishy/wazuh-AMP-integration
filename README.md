@@ -204,6 +204,18 @@ Expected: Rule 100101, level 10, on the fifth event.
 | Automatic daily log discovery | Passed |
 | Live detection across two Linux servers | Passed |
 
+## Screenshots
+
+### Authentication Failure Detection
+
+![AMP authentication failure](screenshots/A1.png)
+![AMP authentication failure](screenshots/A2.png)
+
+### Brute-Force Detection
+
+![AMP brute-force detection](screenshots/BF1.png)
+![AMP brute-force detection](screenshots/BF2.png)
+
 ## Troubleshooting
 
 If AMP alerts do not appear:
