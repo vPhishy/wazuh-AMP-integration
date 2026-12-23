@@ -1,0 +1,5 @@
+<decoder name="amp-auth">
+  <prematch type="pcre2">^\[\d{2}:\d{2}:\d{2}\]\s+\[System Debug/\d+\]\s*:\s*Login failed for </prematch>
+  <regex type="pcre2" offset="after_prematch">(.+?) via (\S+) - (\w+)\s*:</regex>
+  <order>dstuser,srcip,amp.result</order>
+</decoder>
