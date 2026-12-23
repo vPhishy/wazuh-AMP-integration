@@ -1,0 +1,6 @@
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/home/amp/.ampdata/instances/ADS01/AMP_Logs/AMPLOG_*.log</location>
+  <only-future-events>yes</only-future-events>
+  <restrict type="PCRE2">^\[\d{2}:\d{2}:\d{2}\]\s+\[System Debug/\d+\]\s*:\s*Login failed for .+? via \S+ - Failure\s*:</restrict>
+</localfile>
