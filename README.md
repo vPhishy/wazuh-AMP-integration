@@ -1,7 +1,3 @@
-# wazuh-AMP-integration
-Custom Wazuh decoders and detection rules for AMP (by CubeCoders). Authentication monitoring and brute-force detection
-
-
 # Wazuh AMP Integration
 
 Custom Wazuh decoders and detection rules for monitoring authentication activity in AMP (Application Management Panel) by CubeCoders.
@@ -52,7 +48,7 @@ Debug logging is necessary for the authentication events used by this integratio
 
 ### 2. Install the Decoder
 
-1. Download [amp_decoder.xml](amp_decoder.xml).
+1. Download [amp-decoder.xml](amp-decoder.xml).
 2. Open the Wazuh dashboard.
 3. Navigate to the `Server management` tab >> `Decoders`.
 4. Select `Add new decoders file`.
@@ -61,7 +57,7 @@ Debug logging is necessary for the authentication events used by this integratio
 
 ### 3. Install the Rules
 
-1. Download [amp_rules.xml](amp_rules.xml).
+1. Download [amp-rules.xml](amp-rules.xml).
 2. Navigate to the `Server management` tab >> `Rules`.
 3. Select `Add new rules file`.
 4. Name the file `amp_rules.xml`.
@@ -73,7 +69,7 @@ Validate the rules using the Wazuh ruleset testing tool before restarting the Wa
 
 ### 4. Configure Log Collection
 
-Download [amp_logcollector.xml](amp_logcollector.xml).
+Download [amp-logcollector.xml](amp-logcollector.xml).
 
 On the Linux server hosting AMP, back up the existing Wazuh agent configuration:
 
